@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>about us</title>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">LimeLight</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Collection</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Dropdown
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Men</a></li>
+            <li><a class="dropdown-item" href="#">Women</a></li>
+            <li><a class="dropdown-item" href="#">Summer</a></li>
+            <li><a class="dropdown-item" href="#">Winter</a></li>
+            <li><a class="dropdown-item" href="#">Autumn</a></li>
+            <li><a class="dropdown-item" href="#">Spring</a></li>
+            <li><a class="dropdown-item" href="#">Bridal</a></li>
+            <li><a class="dropdown-item" href="#">Watch</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Hand Bags</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<br>
+<div class="container">
+	<div class="row">
+		<div class="col-md-4">
+			<div class="row">
+				<div class="col-md-3">
+					<img src="op.webp" class="w-100" onclick="currentDiv(1)">
+				</div>
+				<div class="col-md-3">
+					<img src="po.webp" class="w-100" onclick="currentDiv(2)">
+				</div>
+				<div class="col-md-3">
+					<img src="ip.webp" class="w-100" onclick="currentDiv(3)">
+				</div>
+				<div class="col-md-3">
+					<img src="9.webp" class="w-100" onclick="currentDiv(4)">
+				</div>
+			</div>
+			<div class="row mt-4">
+				<div class="col-md-3">
+					<img src="po.webp" class="w-100" onclick="currentDiv(5)">
+				</div>
+				<div class="col-md-3">
+					<img src="lo.AVIF" class="w-100" onclick="currentDiv(6)">
+				</div>
+				<div class="col-md-3">
+					<img src="op.webp" class="w-100" onclick="currentDiv(7)">
+				</div>
+				<div class="col-md-3">
+					<img src="op.webp" class="w-100" onclick="currentDiv(8)">
+				</div>
+			</div>
+			<h1>Description</h1>
+<h4>Shirt</h4>
+<h6>Dyed embroidered shirt </h6>
+<h6>Fabric: Lawn</h6>
+<h5>Other Details</h5>
+<h5>Weight: 204g</h5>
+<h6>Model is wearing size "12-13"</h6>
+<br>
+<h6>Code: F3487SH-607-143</h6>
+
+		</div>
+		<div class="col-md-4">
+			<img src="op.webp" class="w-100 mySlides" style="display: none;">
+			<img src="po.webp" class="w-100 mySlides" style="display: none;">
+			<img src="op.webp" class="w-100 mySlides" style="display: none;">
+			<img src="op.webp" class="w-100 mySlides" style="display: none;">
+			<img src="op.webp" class="w-100 mySlides" style="display: none;">
+			<img src="op.webp" class="w-100 mySlides" style="display: none;">
+			<img src="op.webp" class="w-100 mySlides" style="display: none;">
+			<img src="op.webp" class="w-100 mySlides">
+		</div>
+		<div class="col-md-4">
+			<h1>Cambric Shirt-Embroidered</h1>
+			<h3>Rs. 3,299</h3>
+			<h5>Size:</h5>
+			<button class="btn btn-outline-basic border mb-2">4-5 Years</button>
+			<button class="btn btn-outline-basic border mb-2">6-7 Years</button><br>
+			<button class="btn btn-outline-basic border mb-2">8-9 Years</button>
+			<button class="btn btn-outline-basic border mb-2">10-11 Years</button><br>
+			<button class="btn btn-outline-basic border">12-13 Years</button>
+			<button class="btn btn-outline-basic border">14-15 Years</button>
+			<br>
+			<br>
+			<h5>Quantity:</h5>
+			<input type="number" name="" value="1" >
+			<br>
+			<br>
+			<button class="btn btn-dark w-100">ADD TO CART</button>
+
+		</div>
+	</div>
+</div>
+
+
+<script>
+function currentDiv(n) {
+  showDivs(slideIndex = n);
+}
+
+function showDivs(n) {
+  var i;
+  var x = document.getElementsByClassName("mySlides");
+  var dots = document.getElementsByClassName("demo");
+  if (n > x.length) {slideIndex = 1}
+  if (n < 1) {slideIndex = x.length}
+  for (i = 0; i < x.length; i++) {
+    x[i].style.display = "none";
+  }
+  for (i = 0; i < dots.length; i++) {
+    dots[i].className = dots[i].className.replace(" w3-opacity-off", "");
+  }
+  x[slideIndex-1].style.display = "block";
+  dots[slideIndex-1].className += " w3-opacity-off";
+}
+</script>
+
+
+
+
+
+</body>
+</html>
